@@ -116,8 +116,8 @@ function splitWords(el){
 /* About H2 with mixed color spans -> word split manually preserving muted span */
 const aboutH2 = document.getElementById('about-h2');
 (function buildAboutH2(){
-  const part1 = "Saya lulusan Teknik Informatika yang senang mengubah ide jadi web yang benar-benar jalan — dari HTML, PHP, sampai database MySQL, ";
-  const part2 = "dengan pengalaman nyata di jaringan komputer, produksi konten digital bersertifikasi BNSP, serta kebiasaan kerja teliti dan cepat beradaptasi.";
+  const part1 = "Saya lulusan Teknik Informatika yang senang mengubah ide jadi web yang benar-benar jalan — dari HTML, PHP, sampai database MySQL,dengan pengalaman nyata di jaringan komputer, operator produksi dan pernah mengikuti pelatihan konten digital bersertifikasi BNSP, serta kebiasaan kerja teliti dan cepat beradaptasi. ";
+  const part2 = "";
   const frag = document.createDocumentFragment();
   let wordIndex = 0;
   function addWords(text, muted){
